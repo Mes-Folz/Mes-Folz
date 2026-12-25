@@ -1,56 +1,70 @@
 <div align="center">
+  <img src="https://github.com/Mes-Folz.png" width="150" height="150" alt="Mesiah Garmino" />
 
-  <img src="https://github.com/Mes-Folz.png" width="150" height="150" alt="GitHub profile picture of Mesiah Garmino" style="border-radius: 50%;" />
+  # Mesiah Garmino
 
-  # Hi, I'm Mesiah Garmino
-
-  **BSCS 2nd Year Student**  
-  West Visayas State University - Main Campus
+  **BSCS 2nd-Year Student** at **West Visayas State University - Main Campus**
 
   [![GitHub](https://img.shields.io/badge/GitHub-Mes--Folz-181717?style=for-the-badge&logo=github)](https://github.com/Mes-Folz)
+  [![Facebook](https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/mesiah.garmino)
+</div>
 
-## About Me
+## About
 
-I'm a second-year Bachelor of Science in Computer Science student at **West Visayas State University - Main Campus**. I enjoy building web projects, learning new tools, and exploring how software can solve real problems.
+I build practical web, desktop, AI, and interactive projects while studying Computer Science. My current work spans full-stack applications, local AI assistants, computer vision, real-time browser experiences, and creative tools.
+
+## Featured Public Projects
+
+| Project | What I'm building | Stack |
+| --- | --- | --- |
+| [HackLink](https://github.com/Mes-Folz/HackLink) | A community platform for Iloilo developers, designers, students, hackathon teams, Guilds, and events. | Next.js 16, React 19, TypeScript, Tailwind CSS, Auth.js, Prisma, Neon Postgres |
+| [LUNA](https://github.com/Mes-Folz/LUNA) | A local unified neural assistant focused on private, on-device interactions. | Python |
+| [Wii-Based-Piano](https://github.com/Mes-Folz/Wii-Based-Piano) | A LAN-connected piano with a host application and phone controller, multiple instruments, and real-time note control. | TypeScript, Vite, WebSocket |
+| [JoJoVision](https://github.com/Mes-Folz/JoJoVision) | A computer-vision project for pose and movement tracking. | TypeScript, MediaPipe |
+| [NoteConnector](https://github.com/Mes-Folz/NoteConnector) | A desktop application for connecting and working with notes. | TypeScript, Tauri |
+| [Art Appreciation Portfolio](https://github.com/Mes-Folz/Art-Appreciation-Portfolio) | A web-based art appreciation portfolio. | HTML, CSS |
+| [Sa Poste Cafe Website](https://github.com/Mes-Folz/WebDec-Act5) | A multi-page cafe website with a live [WebGL order customizer](https://sapostecafe.vercel.app). | HTML5, CSS3, Vanilla JavaScript, WebGL |
 
 ## Tech Stack
 
-### Frontend
+**Frontend**
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
-
-### Backend
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
-![Auth.js](https://img.shields.io/badge/Auth.js-000000?style=flat&logo=auth.js&logoColor=white)
-
-### Languages
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 
-### Cloud
+**Languages and Backend**
 
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Neon](https://img.shields.io/badge/Neon_Postgres-00E599?style=flat&logo=neon&logoColor=black)
 
-## AI Assistants
+**Tools and Interests**
 
-![OpenAI Codex](https://img.shields.io/badge/Codex-412991?style=flat&logo=openai&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat&logo=githubcopilot&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat&logo=blender&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat&logo=google&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=flat&logo=tauri&logoColor=white)
 
-## Currently Upskilling
+## Currently Exploring
 
-**Blender** - learning 3D modeling and exploring digital art.
+- Building and refining the HackLink community platform
+- Local AI assistants and privacy-focused computing
+- Real-time web interactions and WebSocket applications
+- Computer vision with MediaPipe
+- 3D modeling and digital art with Blender
 
-## Contact Me
+## GitHub Activity
 
-[![Facebook](https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/mesiah.garmino)
-
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Mes-Folz&show_icons=true&theme=tokyonight&hide_border=true" alt="Mes-Folz GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mes-Folz&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </div>
