@@ -17,13 +17,21 @@ I build practical web, desktop, AI, and interactive projects while studying Comp
 
 | Project | What I'm building | Stack |
 | --- | --- | --- |
-| [HackLink](https://github.com/Mes-Folz/HackLink) | A community platform for Iloilo developers, designers, students, hackathon teams, Guilds, and events. | Next.js 16, React 19, TypeScript, Tailwind CSS, Auth.js, Prisma, Neon Postgres |
-| [LUNA](https://github.com/Mes-Folz/LUNA) | A local unified neural assistant focused on private, on-device interactions. | Python |
 | [Wii-Based-Piano](https://github.com/Mes-Folz/Wii-Based-Piano) | A LAN-connected piano with a host application and phone controller, multiple instruments, and real-time note control. | TypeScript, Vite, WebSocket |
-| [JoJoVision](https://github.com/Mes-Folz/JoJoVision) | A computer-vision project for pose and movement tracking. | TypeScript, MediaPipe |
-| [NoteConnector](https://github.com/Mes-Folz/NoteConnector) | A desktop application for connecting and working with notes. | TypeScript, Tauri |
 | [Art Appreciation Portfolio](https://github.com/Mes-Folz/Art-Appreciation-Portfolio) | A web-based art appreciation portfolio. | HTML, CSS |
 | [Sa Poste Cafe Website](https://github.com/Mes-Folz/WebDec-Act5) | A multi-page cafe website with a live [WebGL order customizer](https://sapostecafe.vercel.app). | HTML5, CSS3, Vanilla JavaScript, WebGL |
+
+## Private and In-Progress Work
+
+| Project | What I'm building | Stack |
+| --- | --- | --- |
+| **HackLink** | A private community platform for local developers, designers, hackathon teams, Guilds, and events. | Next.js 16, React 19, TypeScript, Tailwind CSS, Auth.js, Prisma, Neon Postgres |
+| **OpenEdit** | A private in-development web project. | HTML |
+| **Roblox Game Alpha** | A temporary private Roblox Studio project. | Roblox Studio, Luau |
+| **OOP Midterms Project** | A private object-oriented programming project. | Java, Java Swing |
+| **LUNA** | An offline-first Windows voice assistant focused on private, on-device interactions. | Python 3.10-3.12, ONNX Runtime, Faster Whisper, openWakeWord, NumPy |
+| **JoJoVision** | A computer-vision project for pose and movement tracking. | React 19, TypeScript, Vite, Tailwind CSS 4, MediaPipe Vision, GSAP |
+| **NoteConnector** | A desktop application for connecting and working with notes. | React 19, TypeScript, Vite, Tailwind CSS 4, React Flow, FastAPI, Python |
 
 ## Tech Stack
 
